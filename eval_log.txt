@@ -1,0 +1,71 @@
+[EVAL] test crops: 7632
+[EVAL] loaded checkpoint from epoch 22, val_acc=0.7602507961783439
+/home/omkar/CROP MAPPING/AST-STCLN/evaluate.py:58: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with autocast():
+  eval 0/1908
+  eval 50/1908
+  eval 100/1908
+  eval 150/1908
+  eval 200/1908
+  eval 250/1908
+  eval 300/1908
+  eval 350/1908
+  eval 400/1908
+  eval 450/1908
+  eval 500/1908
+  eval 550/1908
+  eval 600/1908
+  eval 650/1908
+  eval 700/1908
+  eval 750/1908
+  eval 800/1908
+  eval 850/1908
+  eval 900/1908
+  eval 950/1908
+  eval 1000/1908
+  eval 1050/1908
+  eval 1100/1908
+  eval 1150/1908
+  eval 1200/1908
+  eval 1250/1908
+  eval 1300/1908
+  eval 1350/1908
+  eval 1400/1908
+  eval 1450/1908
+  eval 1500/1908
+  eval 1550/1908
+  eval 1600/1908
+  eval 1650/1908
+  eval 1700/1908
+  eval 1750/1908
+  eval 1800/1908
+  eval 1850/1908
+  eval 1900/1908
+
+==================================================
+ AST-STCLN evaluation on PASTIS fold-5 test split
+==================================================
+  mIoU  : 0.3809
+  OA    : 0.7787
+  mF1   : 0.4780
+  Kappa : 0.7267
+
+Per-class IoU:
+  class  1:  0.8209
+  class  2:  0.7570
+  class  3:  0.8224
+  class  4:  0.6567
+  class  5:  0.6950
+  class  6:  0.0697
+  class  7:  0.1959
+  class  8:  0.5222
+  class  9:  0.5458
+  class 10:  0.1393
+  class 11:  0.5792
+  class 12:  0.1870
+  class 13:  0.0000
+  class 14:  0.1786
+  class 15:  0.6302
+  class 16:  0.0000
+  class 17:  0.0563
+  class 18:  0.0000
